@@ -1,16 +1,16 @@
-# Skill های سئوی محسن طاوسی
+# مجموعه Skill های سئوی محسن طاوسی
 
-Skill های رایگان هوش مصنوعی برای کارهای SEO، GEO و AEO، نوشته [محسن طاوسی](https://mohsentavoosi.com). این Skill ها در Claude، ChatGPT، Gemini، Grok، Codex، Cursor و Antigravity کار می کنند.
+این مخزن Skill های رایگان هوش مصنوعی برای کارهای SEO، GEO و AEO را دارد، نوشته [محسن طاوسی](https://mohsentavoosi.com). این Skill ها در Claude، ChatGPT، Gemini، Grok، Codex، Cursor و Antigravity کار می کنند.
 
 [English](README.md)
 
-## Skill های این مخزن
+## فهرست Skill های این مخزن
 
-| Skill | چه کاری انجام می دهد |
+| نام Skill | چه کاری انجام می دهد |
 |---|---|
 | [آنبوردینگ پروژه سئو](skills/mohsentavoosi-onboarding/) | قبل از هر کاری، هوش مصنوعی را کامل سوار پروژه سئوی شما می کند و فایل های پروژه را می سازد |
 
-Skill های رایگان دیگر هم همین جا اضافه می شوند.
+بقیه Skill های رایگان هم همین جا اضافه می شوند.
 
 ## آنبوردینگ پروژه سئو
 
