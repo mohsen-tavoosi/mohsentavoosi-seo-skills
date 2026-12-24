@@ -2,6 +2,9 @@
 
 ## SEO Project Onboarding
 
+### 1.1
+- Related tutorials and the installation guide now open in English, or in Persian for Persian-speaking users.
+
 ### 1.0
 First public release.
 - 9 onboarding stages, one question per message, in the user's own language.

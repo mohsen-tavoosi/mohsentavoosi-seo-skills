@@ -1,6 +1,6 @@
 # SEO project profile
 
-> Template by Mohsen Tavoosi: SEO project profile | Guide: https://mohsentavoosi.com/p/onboarding/
+> Template by Mohsen Tavoosi: SEO project profile | Guide: https://mohsentavoosi.com/en/p-en/onboarding-en/
 
 - Updated on:
 - Where the files are kept:
@@ -57,4 +57,4 @@
 -
 
 ---
-Built with Mohsen Tavoosi's SEO Onboarding skill, version 1.0 | https://mohsentavoosi.com/p/onboarding/
+Built with Mohsen Tavoosi's SEO Onboarding skill, version 1.1 | https://mohsentavoosi.com/en/p-en/onboarding-en/

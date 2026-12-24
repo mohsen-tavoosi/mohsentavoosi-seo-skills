@@ -28,7 +28,7 @@ An AI only gives good SEO output when it gets good input. Without your project's
 
 Where you have no data, you just say "I don't have it". The skill records that and moves on. It never invents a number.
 
-**Language:** the skill file is written in English so that every AI reads it the same way. It talks to you in the language you write in: Persian, English, Arabic, Turkish or any other.
+**Language:** the skill file is written in English so that every AI reads it the same way. It talks to you in the language you write in.
 
 ### Download
 
@@ -82,15 +82,17 @@ Start onboarding my SEO project
 Follow this file and start right now.
 ```
 
-Step-by-step guide with screenshots (in Persian): https://mohsentavoosi.com/p/onboarding/
+### Step-by-step guide with screenshots
+
+[English](https://mohsentavoosi.com/en/p-en/onboarding-en/) · [العربية](https://mohsentavoosi.com/ar/p-ar/onboarding-ar/) · [Deutsch](https://mohsentavoosi.com/de/p-de/onboarding-de/) · [Español](https://mohsentavoosi.com/es/p-es/onboarding-es/) · [Français](https://mohsentavoosi.com/fr/p-fr/onboarding-fr/) · [Italiano](https://mohsentavoosi.com/it/p-it/onboarding-it/) · [日本語](https://mohsentavoosi.com/ja/p-ja/onboarding-ja/) · [Nederlands](https://mohsentavoosi.com/nl/p-nl/onboarding-nl/) · [Polski](https://mohsentavoosi.com/pl/p-pl/onboarding-pl/) · [Português](https://mohsentavoosi.com/pt/p-pt/onboarding-pt/) · [Русский](https://mohsentavoosi.com/ru/p-ru/onboarding-ru/) · [Türkçe](https://mohsentavoosi.com/tr/p-tr/onboarding-tr/) · [Tiếng Việt](https://mohsentavoosi.com/vi/p-vi/onboarding-vi/) · [简体中文](https://mohsentavoosi.com/zh/p-zh/onboarding-zh/) · [فارسی](https://mohsentavoosi.com/p/onboarding/)
 
 ## About the author
 
 Mohsen Tavoosi has worked in SEO since 2012, both hands-on and as a teacher, on Persian-language and international projects. He is the author of the course "International + Persian SEO/GEO/AEO with AI" and of the Mohsen Tavoosi MCP, which makes all of his SEO skills (keyword research, page planning, page pruning, content, SEO titles, disavow, sponsored posts) available inside your own AI.
 
-- Website: https://mohsentavoosi.com
+- Website: https://mohsentavoosi.com/en/
 - MCP: https://ai.mohsentavoosi.com
-- Course: https://mohsentavoosi.com/course/seo/
+- Course: https://mohsentavoosi.com/en/course-en/seo-geo-aeo-international-with-ai/
 - Telegram: https://t.me/mohsentavoosiseo
 - Instagram: https://instagram.com/mohsentavoosi.seo
 - YouTube: https://youtube.com/c/mohsentavoosi

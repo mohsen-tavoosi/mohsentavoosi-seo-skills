@@ -1,6 +1,6 @@
 # SEO project status
 
-> Template by Mohsen Tavoosi: SEO project status | Guide: https://mohsentavoosi.com/p/onboarding/
+> Template by Mohsen Tavoosi: SEO project status | Guide: https://mohsentavoosi.com/en/p-en/onboarding-en/
 
 - Updated on:
 

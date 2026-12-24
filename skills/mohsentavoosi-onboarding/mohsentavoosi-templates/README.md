@@ -1,6 +1,6 @@
 # SEO project templates (Mohsen Tavoosi)
 
-This folder holds the empty templates that Mohsen Tavoosi's SEO Onboarding skill fills in for your project. The skill fills them in your own language; file names and column names stay in English. Guide (in Persian): https://mohsentavoosi.com/p/onboarding/
+This folder holds the empty templates that Mohsen Tavoosi's SEO Onboarding skill fills in for your project. The skill fills them in your own language; file names and column names stay in English. Guide: https://mohsentavoosi.com/en/p-en/onboarding-en/
 
 | File | What it holds |
 |---|---|
