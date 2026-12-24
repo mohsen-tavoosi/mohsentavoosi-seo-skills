@@ -100,10 +100,11 @@ Mohsen Tavoosi has worked in SEO since 2012, both hands-on and as a teacher, on 
 
 ## Licence
 
-Copyright © Mohsen Tavoosi. Published under [CC BY-ND 4.0](LICENSE).
+Copyright © Mohsen Tavoosi. Published under [CC BY-NC-ND 4.0](LICENSE).
 
-- **You may** use these skills in your own work, including client work, and share the original files.
+- **You may** use these skills on your own website or project, and share the original files free of charge.
 - **You must** keep the name "Mohsen Tavoosi" and a link to this repository.
+- **You may not** use them commercially: no selling, no including them in a paid product, course or service.
 - **You may not** publish changed, translated or renamed versions. Changing a skill for your own private use is fine.
 
 This repository is the original source. Versions are listed in the [changelog](CHANGELOG.md).

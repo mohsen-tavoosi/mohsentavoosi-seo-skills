@@ -57,4 +57,4 @@
 -
 
 ---
-Built with Mohsen Tavoosi's SEO Onboarding skill, version 1.1 | https://mohsentavoosi.com/en/p-en/onboarding-en/
+Built with Mohsen Tavoosi's SEO Onboarding skill, version 1.2 | https://mohsentavoosi.com/en/p-en/onboarding-en/

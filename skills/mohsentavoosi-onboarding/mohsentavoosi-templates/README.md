@@ -19,5 +19,5 @@ This folder holds the empty templates that Mohsen Tavoosi's SEO Onboarding skill
 - An empty cell means unknown. Do not write made-up numbers.
 - These files are your project data. Do not keep them anywhere public.
 
-Copyright Mohsen Tavoosi. Licence: CC BY-ND 4.0. Free to use and to share unchanged, as long as the name Mohsen Tavoosi and the link to the source stay in place.
+Copyright Mohsen Tavoosi. Licence: CC BY-NC-ND 4.0. Free to use on your own project and to share unchanged, not for commercial use, as long as the name Mohsen Tavoosi and the link to the source stay in place.
 Source: https://github.com/mohsen-tavoosi/mohsentavoosi-seo-skills

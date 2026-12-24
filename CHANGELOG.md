@@ -2,6 +2,9 @@
 
 ## SEO Project Onboarding
 
+### 1.2
+- Licence changed to CC BY-NC-ND 4.0: commercial use is not allowed.
+
 ### 1.1
 - Related tutorials and the installation guide now open in English, or in Persian for Persian-speaking users.
 
