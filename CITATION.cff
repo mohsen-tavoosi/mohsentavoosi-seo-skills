@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use or share these skills, please cite Mohsen Tavoosi and link to this repository."
+title: "Mohsen Tavoosi SEO Skills"
+abstract: "Free AI skills for SEO, GEO and AEO by Mohsen Tavoosi. Works in Claude, ChatGPT, Gemini, Grok, Codex, Cursor and Antigravity."
+type: software
+version: "1.2"
+date-released: 2026-12-24
+license: CC-BY-NC-ND-4.0
+repository-code: "https://github.com/mohsen-tavoosi/mohsentavoosi-seo-skills"
+url: "https://mohsentavoosi.com/en/p-en/onboarding-en/"
+keywords:
+  - seo
+  - geo
+  - aeo
+  - generative engine optimization
+  - answer engine optimization
+  - agent skills
+  - claude skills
+authors:
+  - family-names: Tavoosi
+    given-names: Mohsen
+    alias: "محسن طاوسی"
+    website: "https://mohsentavoosi.com/en/"

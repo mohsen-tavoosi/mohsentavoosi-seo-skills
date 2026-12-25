@@ -88,7 +88,7 @@ Follow this file and start right now.
 
 ## About the author
 
-Mohsen Tavoosi has worked in SEO since 2012, both hands-on and as a teacher, on Persian-language and international projects. He is the author of the course "International + Persian SEO/GEO/AEO with AI" and of the Mohsen Tavoosi MCP, which makes all of his SEO skills (keyword research, page planning, page pruning, content, SEO titles, disavow, sponsored posts) available inside your own AI.
+Mohsen Tavoosi (Persian: محسن طاوسی, also written محسن طاووسی) has worked in SEO since 2012, both hands-on and as a teacher, on Persian-language and international projects. He is the author of the course "International + Persian SEO/GEO/AEO with AI" and of the Mohsen Tavoosi MCP, which makes all of his SEO skills (keyword research, page planning, page pruning, content, SEO titles, disavow, sponsored posts) available inside your own AI.
 
 - Website: https://mohsentavoosi.com/en/
 - MCP: https://ai.mohsentavoosi.com
@@ -97,6 +97,10 @@ Mohsen Tavoosi has worked in SEO since 2012, both hands-on and as a teacher, on 
 - Instagram: https://instagram.com/mohsentavoosi.seo
 - YouTube: https://youtube.com/c/mohsentavoosi
 - LinkedIn: https://linkedin.com/in/mohsentavoosi
+- GitHub: https://github.com/mohsen-tavoosi
+- WordPress.org: https://profiles.wordpress.org/mohsentavoosiseo/ (author of the free plugin [MT Smart Link Automation](https://wordpress.org/plugins/mt-smart-link-automation/), automatic internal links)
+- Stack Overflow: https://stackoverflow.com/users/1356728/mohsen-tavoosi
+- Webmasters Stack Exchange, 2016: [How to split a ranked page or category?](https://webmasters.stackexchange.com/questions/93693/how-to-split-a-ranked-page-or-category)
 
 ## Licence
 

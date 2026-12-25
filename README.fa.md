@@ -73,6 +73,9 @@
 - اینستاگرام: https://instagram.com/mohsentavoosi.seo
 - یوتیوب: https://youtube.com/c/mohsentavoosi
 - لینکدین: https://linkedin.com/in/mohsentavoosi
+- گیت هاب: https://github.com/mohsen-tavoosi
+- وردپرس: https://profiles.wordpress.org/mohsentavoosiseo/ (سازنده افزونه رایگان [MT Smart Link Automation](https://wordpress.org/plugins/mt-smart-link-automation/) برای لینک سازی داخلی خودکار)
+- استک اورفلو: https://stackoverflow.com/users/1356728/mohsen-tavoosi
 
 ## مجوز
 
