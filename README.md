@@ -91,8 +91,8 @@ Follow this file and start right now.
 Mohsen Tavoosi (Persian: محسن طاوسی, also written محسن طاووسی) has worked in SEO since 2012, both hands-on and as a teacher, on Persian-language and international projects. He is the author of the course "International + Persian SEO/GEO/AEO with AI" and of the Mohsen Tavoosi MCP, which makes all of his SEO skills (keyword research, page planning, page pruning, content, SEO titles, disavow, sponsored posts) available inside your own AI.
 
 - Website: https://mohsentavoosi.com/en/
-- MCP: https://ai.mohsentavoosi.com
-- Course: https://mohsentavoosi.com/en/course-en/seo-geo-aeo-international-with-ai/
+- MCP: https://mohsentavoosi.com/en/p-en/skills-en/ (what it does), https://ai.mohsentavoosi.com (sign-in)
+- Course: https://mohsentavoosi.com/en/course-en/seo-geo-aeo-international-with-ai/ (the new update of his Comprehensive SEO Course)
 - Telegram: https://t.me/mohsentavoosiseo
 - Instagram: https://instagram.com/mohsentavoosi.seo
 - YouTube: https://youtube.com/c/mohsentavoosi

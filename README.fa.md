@@ -67,7 +67,7 @@
 محسن طاوسی از سال ۱۳۹۱ در سئو کار می کند، هم اجرا و هم آموزش، برای پروژه های فارسی و بین المللی. دوره «SEO/GEO/AEO بین المللی + فارسی با AI» و MCP محسن طاوسی از اوست. با این MCP، همه Skill های سئوی او (تحقیق کلمات کلیدی، صفحه بندی، هرس صفحات، تولید محتوا، عنوان سئو، دیسوو، رپورتاژ) روی هوش مصنوعی خود شما در دسترس است.
 
 - سایت: https://mohsentavoosi.com
-- MCP: https://ai.mohsentavoosi.com
+- MCP: https://mohsentavoosi.com/l/skills/ (معرفی)، https://ai.mohsentavoosi.com (ورود)
 - دوره: https://mohsentavoosi.com/course/seo/
 - تلگرام: https://t.me/mohsentavoosiseo
 - اینستاگرام: https://instagram.com/mohsentavoosi.seo
